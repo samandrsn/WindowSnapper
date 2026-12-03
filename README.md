@@ -14,6 +14,7 @@
   <img alt="Swift" src="https://img.shields.io/badge/Swift-5.9-F05138?logo=swift&logoColor=white">
   <img alt="Version 1.1" src="https://img.shields.io/badge/version-1.1-5B8CFF">
   <img alt="Size" src="https://img.shields.io/badge/app%20size-~1%20MB-2EA44F">
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-lightgrey">
 </p>
 
 <p align="center">
@@ -32,6 +33,7 @@
 - [Settings](#settings)
 - [Help & FAQ](#help--faq)
 - [Building from source](#building-from-source)
+- [License](#license)
 
 ## Features
 
@@ -213,6 +215,10 @@ The app icon is drawn in code: `swift scripts/make_icon.swift <out.iconset>`, th
 | `Sources/SnapCore` | Pure logic: snap geometry and cycling, drag zones, layout models, window matching |
 | `Sources/WindowSnapper` | The menu bar app: hotkeys, Accessibility, drag preview, layouts, settings |
 | `Tests/SnapCoreTests` | Unit tests |
+
+## License
+
+WindowSnapper is released under the [MIT License](LICENSE). You're free to use, change and share it.
 
 ---
 
